@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./style.css">
+    <title>Ürün Ekle</title>
+</head>
+<body>
+    <div class="out">    
+        <div class="base">
+            <div class="dict">
+                <span>Müşteri adı</span>
+                <input type="text" id="customerName" placeholder="Müşteri adı" required>
+            </div>
+            <div class="dict">
+                <span>Ağırlık</span>
+                <input type="text" id="weight" placeholder="Ağırlık" required>
+            </div>
+            <div class="dict">
+                <span>Baskı süresi(dk)</span>
+                <input type="text" id="printTime" placeholder="Baskı süresi(dk)" required>
+            </div>
+            <div class="dict">
+                <span>Malzeme</span>
+                <select id="material" required>
+                </select>
+            </div>
+            <div class="dict">
+                <span>Açıklama</span>
+                <input type="text" id="description" placeholder="Açıklama">
+            </div>
+            <div class="dict">
+                <span>Baskı tarihi</span>
+                <input type="date" id="printDate" placeholder="Baskı tarihi" required>
+            </div>
+            <button onclick="addProduct()">Ürün Ekle</button>
+        </div>
+    </div>
+    <script src="./script.js"></script>
+</body>
+</html>

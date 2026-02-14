@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./style.css">
+    <title>Maliyet Hesapla</title>
+</head>
+<body>
+    <div class="out">
+        <div class="base">
+            <div class="dict">
+                <span>Ağırlık</span>
+                <input type="text" id="weight" placeholder="Ağırlık" required>
+            </div>
+            <div class="dict">
+                <span>Baskı süresi(dk)</span>
+                <input type="text" id="printTime" placeholder="Baskı süresi(dk)" required>
+            </div>
+            <div class="dict">
+                <span>Malzeme</span>
+                <select name="Malzeme" id="material" required>
+                </select>
+            </div>
+            <button onclick="calculateCost()">Maliyet Hesapla</button>
+        </div>
+        <div class="base">
+            <div class="dict">
+                <span>Filament Maliyeti</span>
+                <span id="filamentCost">-</span>
+            </div>
+
+            <div class="dict">
+                <span>Elektrik Maliyeti</span>
+                <span id="electricityCost">-</span>
+            </div>
+
+            <div class="dict">
+                <span>Ana Satış Ücreti</span>
+                <span id="mainSalesFee">-</span>
+            </div>
+
+            <div class="dict">
+                <span>Toplam Maliyet</span>
+                <span id="totalCost">-</span>
+            </div>
+
+            <div class="dict">
+                <span>Satış Fiyatı</span>
+                <span id="salePrice">-</span>
+            </div>
+
+            <div class="dict">
+                <span>Kâr</span>
+                <span id="profit">-</span>
+            </div>
+        </div>
+    </div>
+    <script src="./script.js"></script>
+</body>
+</html>

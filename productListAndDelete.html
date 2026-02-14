@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Ürün Listele ve Sil</title>
+</head>
+<body>
+    <div class="list-container" id="product-list">
+        <h2>Ürün Listesi</h2>
+        <table id="productsTable">
+            <thead>
+                <tr>
+                    <th></th>
+                    <th>Müşteri Adı</th>
+                    <th>Ağırlık</th>
+                    <th>Baskı Süresi(dk)</th>
+                    <th>Açıklama</th>
+                    <th>Baskı Zorluğu</th>
+                    <th>Malzeme</th>
+                    <th>Basım Tarihi</th>
+                    <th>Filament Maliyeti</th>
+                    <th>Elektrik Maliyeti</th>
+                    <th>Toplam Maliyet</th>
+                    <th>Ham Fiyat</th>
+                    <th>Satış Fiyatı</th>
+                    <th>Kâr</th>
+                </tr>
+            </thead>
+            <tbody>
+                <!-- Ürünler buraya yüklenecek -->
+            </tbody>
+        </table>
+        <button onclick="deleteSelectedProducts()">Seçili Ürünleri Sil</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

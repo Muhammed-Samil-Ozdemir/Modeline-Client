@@ -1,0 +1,529 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Montserrat', sans-serif;
+}
+
+body {
+    height: 100vh;
+    background: linear-gradient(135deg, #1e293b, #020617);
+    color: #e2e8f0;
+}
+
+/* ===== ORTA PANEL ===== */
+
+.base,
+.list-container,
+.fixed-costs {
+    background: rgba(2, 6, 23, 0.95);
+    border-radius: 14px;
+    box-shadow: 0 25px 70px rgba(0,0,0,0.6);
+    backdrop-filter: blur(6px);
+}
+
+/* ===== ANA MENU ===== */
+
+.base {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    padding: 30px;
+    width: 420px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.base h1 {
+    text-align: center;
+    font-size: 42px;
+    background: linear-gradient(90deg, #38bdf8, #6366f1);
+}
+
+/* ===== MENU LINK ===== */
+
+.base a {
+    text-decoration: none;
+    background: #020617;
+    border: 1px solid #1e293b;
+    padding: 12px;
+    border-radius: 8px;
+    text-align: center;
+    color: #e2e8f0;
+    transition: 0.2s;
+}
+
+.base a:hover {
+    background: #0ea5e9;
+    border-color: #0ea5e9;
+}
+
+/* ===== MENU LIST FIX ===== */
+
+.base ul {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    padding: 0;
+    margin: 10px 0 0 0;
+}
+
+.base li {
+    width: 100%;
+}
+
+/* Link kart gibi dursun */
+
+.base a {
+    display: block;
+    width: 100%;
+    padding: 14px;
+    border-radius: 10px;
+    text-align: center;
+    font-size: 15px;
+    letter-spacing: 0.3px;
+}
+
+/* ===== FORM SATIR ===== */
+
+.dict {
+    display: grid;
+    grid-template-columns: 1fr 1.3fr;
+    gap: 12px;
+    align-items: center;
+}
+
+.dict span {
+    font-size: 14px;
+    opacity: 0.85;
+}
+
+.dict input,
+.dict select {
+    padding: 8px 10px;
+    border-radius: 7px;
+    border: 1px solid #1e293b;
+    background: #020617;
+    color: #e2e8f0;
+    outline: none;
+}
+
+.dict input:focus,
+.dict select:focus {
+    border-color: #38bdf8;
+    box-shadow: 0 0 0 1px #38bdf8;
+}
+
+/* ===== BUTON ===== */
+
+button {
+    margin-top: 15px;
+    padding: 10px;
+    border-radius: 8px;
+    border: none;
+    background: #0ea5e9;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+button:hover {
+    background: #0284c7;
+}
+
+/* ===== OUT LAYOUT ===== */
+
+.out {
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.out .base {
+    position: static;
+    transform: none;
+}
+
+/* ===== TABLE PANEL ===== */
+
+.list-container {
+    width: 95%;
+    margin: 40px auto;
+    padding: 20px;
+}
+
+.list-container h2 {
+    margin-bottom: 12px;
+}
+
+/* ===== TABLE ===== */
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #020617;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+th {
+    background: #020617;
+    color: #38bdf8;
+    font-weight: 600;
+    padding: 10px;
+    font-size: 13px;
+    border-bottom: 1px solid #1e293b;
+}
+
+td {
+    padding: 9px;
+    border-bottom: 1px solid #020617;
+    font-size: 13px;
+}
+
+tr:hover {
+    background: rgba(56,189,248,0.07);
+}
+
+/* checkbox büyüt */
+
+input[type="checkbox"] {
+    width: 18px;
+    height: 18px;
+}
+
+/* ===== FIXED COST PANEL ===== */
+
+.fixed-costs {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    padding: 25px;
+    width: 500px;
+}
+
+/* Satır */
+
+.row {
+    display: grid;
+    grid-template-columns: 1.4fr 0.7fr 1fr;
+    gap: 12px;
+    align-items: center;
+    padding: 6px 0;
+    border-bottom: 1px solid rgba(255,255,255,0.04);
+}
+
+.row label {
+    font-size: 14px;
+}
+
+.row span {
+    border: 1px solid #1e293b;
+    padding: 6px 8px;
+    border-radius: 6px;
+    color: #38bdf8;
+    background: #020617;
+    font-size: 13px;
+}
+
+.row input {
+    padding: 7px 8px;
+    border-radius: 6px;
+    border: 1px solid #1e293b;
+    background: #020617;
+    color: white;
+    outline: none;
+}
+
+.row input:focus {
+    border-color: #38bdf8;
+    box-shadow: 0 0 0 1px #38bdf8;
+}
+
+.side-panel {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 320px;
+    padding: 18px;
+    background: rgba(2, 6, 23, 0.95);
+    border-radius: 14px;
+    box-shadow: 0 25px 70px rgba(0,0,0,0.6);
+}
+
+.side-panel.left {
+    left: 30px;
+    width: 420px;
+}
+
+.side-panel.right {
+    right: 40px;
+}
+
+.side-panel h3 {
+    margin-bottom: 10px;
+    color: #38bdf8;
+    font-size: 16px;
+}
+
+.side-panel table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 10px;
+}
+
+.side-panel td, .side-panel th {
+    font-size: 12px;
+    padding: 6px;
+    border-bottom: 1px solid #1e293b;
+}
+
+.side-panel input[type="number"] {
+    width: 70px;
+    padding: 4px;
+}
+
+.side-panel th,
+.side-panel td {
+    text-align: center;
+    vertical-align: middle;
+}
+
+.side-panel input[type="number"] {
+    width: 70px;
+    text-align: center;
+}
+
+.side-panel table {
+    table-layout: fixed;
+}
+
+.side-panel input[type="number"] {
+    width: 100%;
+    padding: 8px 10px;
+    border-radius: 7px;
+    border: 1px solid #1e293b;
+    background: #020617;
+    color: #e2e8f0;
+    outline: none;
+    transition: 0.15s;
+}
+
+.side-panel input[type="number"]:focus {
+    border-color: #38bdf8;
+    box-shadow: 0 0 0 1px #38bdf8;
+}
+
+/* ===== TABLE VALUE LOOK = FIXED COST SPAN ===== */
+
+/* Tablo satır yüksekliği fixed-cost ile aynı */
+.side-panel td {
+    height: 34px;
+}
+
+/* Inputlar fixed-cost ile birebir */
+.side-panel input[type="number"] {
+    width: 100%;
+    padding: 7px 8px;
+    border-radius: 6px;
+    border: 1px solid #1e293b;
+    background: #020617;
+    color: #e2e8f0;
+    outline: none;
+}
+
+.side-panel input[type="number"]:focus {
+    border-color: #38bdf8;
+    box-shadow: 0 0 0 1px #38bdf8;
+}
+
+/* ===== TABLE VALUE BOX (GERÇEK SPAN GÖRÜNÜMÜ) ===== */
+
+.side-panel td.value-box {
+    border: 1px solid #1e293b;
+    padding: 6px 8px;
+    border-radius: 6px;
+    color: #38bdf8;
+    background: #020617;
+    font-size: 13px;
+    min-width: 60px;
+}
+
+/* ============================= */
+/* 📱 MOBILE / TABLET RESPONSIVE */
+/* ============================= */
+
+/* ================================= */
+/* 📱 RESPONSIVE TABLET + MOBILE     */
+/* ================================= */
+
+@media (max-width: 1200px) {
+
+    /* Absolute layout kır */
+    .base,
+    .fixed-costs,
+    .side-panel {
+        position: static;
+        transform: none;
+        left: auto;
+        right: auto;
+        top: auto;
+        margin: 15px auto;
+        width: 96%;
+        max-width: 600px;
+    }
+
+    /* Layout column */
+    .out {
+        flex-direction: column;
+        height: auto;
+        gap: 15px;
+        padding: 10px;
+    }
+
+    /* Grid → Tek sütun */
+    .row,
+    .dict {
+        grid-template-columns: 1fr;
+        gap: 6px;
+    }
+
+    /* Table scroll */
+    table,
+    #productsTable,
+    .side-panel table {
+        display: block;
+        overflow-x: auto;
+        white-space: nowrap;
+        width: 100%;
+    }
+
+    /* Inputs geniş */
+    input,
+    select,
+    .row input,
+    .dict input,
+    .side-panel input {
+        width: 100%;
+        font-size: 16px;
+        padding: 10px;
+    }
+
+    /* Buttons full */
+    button {
+        width: 100%;
+        padding: 12px;
+        font-size: 15px;
+    }
+
+    /* Containers */
+    .list-container {
+        width: 96%;
+        margin: 15px auto;
+        padding: 14px;
+    }
+}
+
+
+/* ================================= */
+/* 📱 SMALL PHONE (<600px)           */
+/* ================================= */
+
+@media (max-width: 600px) {
+
+    body {
+        padding: 8px;
+    }
+
+    h1 { font-size: 22px; }
+    h2 { font-size: 16px; }
+    h3 { font-size: 14px; }
+
+    th, td {
+        font-size: 11px;
+        padding: 5px;
+    }
+
+    .row span,
+    .dict span {
+        font-size: 12px;
+    }
+
+    input, select {
+        font-size: 15px;
+        padding: 9px;
+    }
+
+    button {
+        font-size: 14px;
+        padding: 11px;
+    }
+}
+
+
+/* ================================= */
+/* 📱 MAIN MENU FIX (<900px)         */
+/* ================================= */
+
+@media (max-width: 900px) {
+
+    .base {
+        position: static;
+        transform: none;
+        width: 95%;
+        max-width: 420px;
+        margin: 40px auto;
+        padding: 20px;
+    }
+
+    body {
+        display: block;
+        height: auto;
+        padding: 10px;
+    }
+
+    .base h1 {
+        font-size: 26px;
+        text-align: center;
+    }
+
+    .base ul {
+        gap: 10px;
+    }
+
+    .base a {
+        padding: 14px;
+        font-size: 15px;
+        border-radius: 10px;
+    }
+}
+
+
+/* ================================= */
+/* 📱 VERY SMALL PHONE (<480px)      */
+/* ================================= */
+
+@media (max-width: 480px) {
+
+    .base {
+        padding: 16px;
+        border-radius: 10px;
+    }
+
+    .base h1 {
+        font-size: 22px;
+    }
+
+    .base a {
+        padding: 13px;
+        font-size: 14px;
+    }
+}
+

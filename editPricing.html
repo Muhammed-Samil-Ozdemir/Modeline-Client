@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Fiyatlandırma Düzenle</title>
+</head>
+<body>
+    <div class="fixed-costs">
+
+        <div class="row">
+            <label>Filament Kg Fiyatı</label>
+            <span id="val_FilamentCostPerKg">-</span>
+            <input id="FilamentCostPerKg" type="number" step="0.01" placeholder="Yeni değer">
+        </div>
+
+        <div class="row">
+            <label>Saatlik kW Tüketim</label>
+            <span id="val_HourlyKwConsumption">-</span>
+            <input id="HourlyKwConsumption" type="number" step="0.01" placeholder="Yeni değer">
+        </div>
+
+        <div class="row">
+            <label>kWh Fiyatı</label>
+            <span id="val_KwhPrice">-</span>
+            <input id="KwhPrice" type="number" step="0.01" placeholder="Yeni değer">
+        </div>
+
+        <div class="row">
+            <label>Saatlik Baskı Ücreti</label>
+            <span id="val_HourlyPrintingFee">-</span>
+            <input id="HourlyPrintingFee" type="number" step="0.01" placeholder="Yeni değer">
+        </div>
+
+        <div class="row">
+            <label>Baskı Çarpanı</label>
+            <span id="val_HourlyPrintingMultiplier">-</span>
+            <input id="HourlyPrintingMultiplier" type="number" step="0.01" placeholder="Yeni değer">
+        </div>
+
+        <div class="row">
+            <label>Kurulum Ücreti</label>
+            <span id="val_SetupFee">-</span>
+            <input id="SetupFee" type="number" step="0.01" placeholder="Yeni değer">
+        </div>
+
+        <div class="row">
+            <label>Kâr Oranı (%)</label>
+            <span id="val_ProfitRate">-</span>
+            <input id="ProfitRate" type="number" step="0.01" placeholder="Yeni değer">
+        </div>
+
+        <div class="row">
+            <label>Gram Başına Maliyet</label>
+            <span id="val_CostPerGram">-</span>
+            <input id="CostPerGram" type="number" step="0.01" placeholder="Yeni değer">
+        </div>
+
+        <button onclick="updateFixedCosts()">Güncelle</button>
+    </div>
+<div class="side-panel left">
+    <h3>Zorluk Katsayıları</h3>
+    <table id="difficultyTable">
+        <thead>
+            <tr>
+                <th>İsim</th>
+                <th>Katsayı</th>
+                <th>Limit(gr/dk)</th>
+                <th>Yeni Katsayı</th>
+                <th>Yeni Limit</th>
+            </tr>
+        </thead>
+        <tbody>
+            <!-- JS dolduracak -->
+        </tbody>
+    </table>
+    <button onclick="updateDifficulty()">Güncelle</button>
+</div>
+
+<div class="side-panel right">
+    <h3>Malzeme Katsayıları</h3>
+    <table id="materialTableEdit">
+        <thead>
+            <tr>
+                <th>İsim</th>
+                <th>Katsayı</th>
+                <th>Yeni Katsayı</th>
+            </tr>
+        </thead>
+        <tbody>
+            <!-- JS dolduracak -->
+        </tbody>
+    </table>
+    <button onclick="updateMaterials()">Güncelle</button>
+</div>
+
+
+
+
+    <script src="script.js"></script>
+</body>
+</html>
